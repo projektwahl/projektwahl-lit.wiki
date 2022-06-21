@@ -1,4 +1,4 @@
-* If you have the data as .json you're almost done. You may need to adjust the names of the fields to `action`, `username`, `openid_id`, `type`, `grade`, `age` etc. Upload the file in the importer.
+* If you have the data as .json you're almost done. You may need to adjust the names of the fields to `action`, `username`, `openid_id`, `type`, `group`, `age` etc. Upload the file in the importer.
 
 
 * If you have the data as .csv
